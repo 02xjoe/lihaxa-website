@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Keep legal pages crawlable but tell search engines not to index
+Disallow: /terms
+Disallow: /privacy
+
+Sitemap: https://lihaxa.com/sitemap.xml
