@@ -7,7 +7,6 @@ import Terms from './pages/Terms';
 import Privacy from './pages/Privacy';
 import { trackEvent } from './utils/analytics';
 
-/** Fire a GA4 page_view on every route change */
 function PageTracker() {
   const location = useLocation();
   useEffect(() => {
@@ -15,7 +14,6 @@ function PageTracker() {
       page_path: location.pathname,
       page_title: document.title,
     });
-    // Scroll to top on navigation
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, [location.pathname]);
   return null;
@@ -36,4 +34,4 @@ export default function App() {
       <Footer />
     </BrowserRouter>
   );
-} nm
+}

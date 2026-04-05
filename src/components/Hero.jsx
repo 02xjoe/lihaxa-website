@@ -10,8 +10,8 @@ const WHATSAPP_URL =
 const CHAT_MESSAGES = [
   { from: 'user', text: 'I have a headache and slight fever.' },
   { from: 'alli', text: 'How long have you had these symptoms?' },
-  { from: 'user', text: 'About 2 days now.' },
-  { from: 'alli', text: "Based on what you've shared, I'd recommend a consult. Want me to connect you to a verified doctor? 💙" },
+  { from: 'user', text: 'About 3 days now.' },
+  { from: 'alli', text: "Based on what you've shared earlier, I'd recommend a consult. Want me to connect you to a verified doctor? " },
 ];
 
 function ChatBubble({ msg, index, visible }) {
@@ -358,26 +358,39 @@ export default function Hero() {
           </motion.div>
 
           {/* Trust line */}
-          <motion.p
+          <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.7 }}
-            style={{
-              marginTop:  '2rem',
-              fontSize:   '0.82rem',
-              color:      '#94A3B8',
-              display:    'flex',
-              alignItems: 'center',
-              gap:        '0.5rem',
-            }}
+            style={{ marginTop: '2rem', display: 'flex', flexDirection: 'column', gap: '0.75rem' }}
           >
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#28BD66" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            No app download needed &nbsp;·&nbsp;
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#28BD66" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            Licensed doctors only &nbsp;·&nbsp;
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#28BD66" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            Available 24/7
-          </motion.p>
+            <p style={{
+              fontSize: '0.82rem', color: '#94A3B8',
+              display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap',
+            }}>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#28BD66" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              No app download needed &nbsp;·&nbsp;
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#28BD66" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Licensed doctors only &nbsp;·&nbsp;
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#28BD66" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Available 24/7
+            </p>
+
+            {/* Compliance badge */}
+            <div style={{
+              display: 'inline-flex', alignItems: 'center', gap: '0.5rem',
+              background: '#EDFBF4', border: '1px solid #28BD6640',
+              borderRadius: '100px', padding: '0.4rem 1rem',
+              alignSelf: 'flex-start',
+            }}>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#28BD66" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              <span style={{ fontSize: '0.75rem', fontWeight: 600, color: '#1a7a45' }}>
+                Your data is confidential — secured to HIPAA, GDPR & NDPR standards
+              </span>
+            </div>
+          </motion.div>
         </div>
 
         {/* Right: chat mockup */}
