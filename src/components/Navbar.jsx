@@ -4,7 +4,7 @@ import { Menu, X } from 'lucide-react';
 import { trackCTAClick, trackNavClick } from '../utils/analytics';
 
 const WHATSAPP_URL =
-  'https://wa.me/2348000000000?text=Hi%20ALLI%2C%20I%20need%20health%20guidance';
+  'https://wa.me/+14155238886?text=Hi%20ALLI%2C%20I%20need%20health%20guidance';
 
 const navLinks = [
   { label: 'How It Works', href: '/#how-it-works' },
@@ -67,19 +67,7 @@ export default function Navbar() {
             onClick={() => trackNavClick('logo')}
             style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '0.5rem' }}
           >
-            <div style={{
-              width: '34px', height: '34px',
-              borderRadius: '9px',
-              background: 'linear-gradient(135deg, #0080FF 0%, #28BD66 100%)',
-              display: 'flex', alignItems: 'center', justifyContent: 'center',
-              flexShrink: 0,
-            }}>
-              <span style={{
-                fontFamily: '"Fraunces", Georgia, serif',
-                fontSize: '1.1rem', fontWeight: 800,
-                color: '#fff', lineHeight: 1,
-              }}>L</span>
-            </div>
+           <img src="./lihaxa-logo.png" alt="Lihaxa" style={{ height: '32px', width: 'auto' }} />
             <span style={{
               fontFamily: '"Fraunces", Georgia, serif',
               fontSize: '1.45rem', fontWeight: 700,
@@ -160,6 +148,7 @@ export default function Navbar() {
             borderTop: '1px solid #E2E8F3',
             padding: '1.5rem',
             display: 'flex', flexDirection: 'column', gap: '1.25rem',
+            alignItems: 'center',
           }}>
             {navLinks.map(({ label, href }) => (
               <a
@@ -184,7 +173,7 @@ export default function Navbar() {
                 padding: '0.75rem 1.4rem', borderRadius: '100px',
                 background: '#25D366', color: '#fff',
                 fontWeight: 700, fontSize: '0.9rem',
-                textDecoration: 'none', alignSelf: 'flex-start',
+                textDecoration: 'none', alignSelf: 'center',
                 boxShadow: '0 2px 12px rgba(37,211,102,0.3)',
               }}
             >
