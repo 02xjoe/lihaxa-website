@@ -84,7 +84,7 @@ export default function Privacy() {
               Lihaxa ("we", "us", or "our") respects your privacy and is committed to protecting your
               personal and health-related information. This Privacy Policy explains how we collect,
               use, disclose, and safeguard your information when you use our services, including our
-              website and WhatsApp-based chatbot (ALLI).
+              website and WhatsApp-based chatbot (ALLY).
             </p>
 
             <h2>1. Information We Collect</h2>
@@ -98,7 +98,7 @@ export default function Privacy() {
 
             <h3>b. Health Information</h3>
             <ul>
-              <li>Symptoms and medical concerns you share with ALLI</li>
+              <li>Symptoms and medical concerns you share with ALLY</li>
               <li>Consultation responses and AI-generated guidance</li>
             </ul>
 
@@ -116,7 +116,7 @@ export default function Privacy() {
 
             <h2>2. How We Use Your Information</h2>
             <ul>
-              <li>Provide chatbot consultations and AI health guidance via ALLI</li>
+              <li>Provide chatbot consultations and AI health guidance via ALLY</li>
               <li>Connect you with verified doctors, pharmacies, or labs</li>
               <li>Process payments and manage your digital wallet</li>
               <li>Improve our services and personalise your experience</li>
@@ -170,7 +170,7 @@ export default function Privacy() {
 
             <h2>8. Medical Disclaimer</h2>
             <p>
-              ALLI by Lihaxa provides informational health guidance only and does not replace
+              ALLY by Lihaxa provides informational health guidance only and does not replace
               professional medical advice, diagnosis, or treatment. Always consult a licensed
               healthcare provider for medical decisions.
             </p>

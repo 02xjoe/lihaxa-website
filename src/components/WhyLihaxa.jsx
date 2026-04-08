@@ -4,14 +4,14 @@ import { Clock, UserCheck, Wallet, Stethoscope, CheckCircle, TrendingUp } from '
 import { observeSection } from '../utils/analytics';
 
 const patientBenefits = [
-  { icon: Clock,      color: '#0080FF', bg: '#EEF5FF', title: 'Response in minutes',     desc: 'ALLI triages your symptoms instantly and connects you to the right doctor — no waiting rooms.' },
+  { icon: Clock,      color: '#0080FF', bg: '#EEF5FF', title: 'Response in minutes',     desc: 'ALLY triages your symptoms instantly and connects you to the right doctor — no waiting rooms.' },
   { icon: UserCheck,  color: '#28BD66', bg: '#EDFBF4', title: 'Verified professionals',  desc: 'Every doctor on Lihaxa is licensed, vetted, and practicing. No guesswork.' },
   { icon: Wallet,     color: '#0080FF', bg: '#EEF5FF', title: 'Transparent pricing',     desc: 'Affordable consultations with no hidden fees. Pay only for what you get.' },
 ];
 
 const doctorBenefits = [
   { icon: Stethoscope,  color: '#28BD66', bg: '#EDFBF4', title: 'Practice from anywhere', desc: 'Set your own hours. See patients remotely through a simple, familiar interface.' },
-  { icon: CheckCircle,  color: '#0080FF', bg: '#EEF5FF', title: 'AI-triaged patients',    desc: 'ALLI pre-screens every patient so you arrive in the consultation ready to help.' },
+  { icon: CheckCircle,  color: '#0080FF', bg: '#EEF5FF', title: 'AI-triaged patients',    desc: 'ALLY pre-screens every patient so you arrive in the consultation ready to help.' },
   { icon: TrendingUp,   color: '#28BD66', bg: '#EDFBF4', title: 'Fair, reliable pay',     desc: 'Competitive consultation fees paid directly to your wallet. Clear terms, always.' },
 ];
 

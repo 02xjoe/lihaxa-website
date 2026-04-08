@@ -4,7 +4,7 @@ import { Menu, X } from 'lucide-react';
 import { trackCTAClick, trackNavClick } from '../utils/analytics';
 
 const WHATSAPP_URL =
-  'https://wa.me/+14155238886?text=Hi%20ALLI%2C%20I%20need%20health%20guidance';
+  'https://wa.me/+14155238886?text=Hi%20ALLY%2C%20I%20need%20health%20guidance';
 
 const navLinks = [
   { label: 'How It Works', href: '/#how-it-works' },
@@ -80,8 +80,7 @@ export default function Navbar() {
             {navLinks.map(({ label, href }) => (
               <a
                 key={label}
-                href={href}
-                onClick={() => trackNavClick(label)}
+                href={href}                onClick={() => trackNavClick(label)}
                 style={{
                   color: '#475569', fontWeight: 500,
                   fontSize: '0.88rem', textDecoration: 'none',
@@ -98,7 +97,7 @@ export default function Navbar() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackCTAClick('Navbar — Chat with ALLI')}
+              onClick={() => trackCTAClick('Navbar — Chat with ALLY')}
               style={{
                 display: 'inline-flex', alignItems: 'center', gap: '0.45rem',
                 padding: '0.6rem 1.25rem', borderRadius: '100px',
@@ -121,7 +120,7 @@ export default function Navbar() {
               }}
             >
               <WaIcon />
-              Chat with ALLI
+              Chat with ALLY
             </a>
           </nav>
 
@@ -167,7 +166,7 @@ export default function Navbar() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackCTAClick('Mobile Nav — Chat with ALLI')}
+              onClick={() => trackCTAClick('Mobile Nav — Chat with ALLY')}
               style={{
                 display: 'inline-flex', alignItems: 'center', gap: '0.5rem',
                 padding: '0.75rem 1.4rem', borderRadius: '100px',
@@ -178,7 +177,7 @@ export default function Navbar() {
               }}
             >
               <WaIcon />
-              Chat with ALLI
+              Chat with ALLY
             </a>
           </div>
         )}

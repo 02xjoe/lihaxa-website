@@ -76,7 +76,7 @@ function ChatMockup() {
           fontFamily: '"Fraunces", Georgia, serif', flexShrink: 0,
         }}>A</div>
         <div>
-          <div style={{ fontWeight: 700, fontSize: '0.85rem', color: '#0B0F1F' }}>ALLI by Lihaxa</div>
+          <div style={{ fontWeight: 700, fontSize: '0.85rem', color: '#0B0F1F' }}>ALLY by Lihaxa</div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '4px', fontSize: '0.72rem', color: '#28BD66', fontWeight: 600 }}>
             <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#28BD66', display: 'inline-block' }} />
             Online now
@@ -178,7 +178,7 @@ export default function Hero() {
               <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.2 }}
                 style={{ fontSize: '1.05rem', color: '#475569', lineHeight: 1.75, marginBottom: '2.5rem', maxWidth: '500px' }}>
                 Lihaxa connects you to verified doctors in minutes, powered by our AI health companion{' '}
-                <strong style={{ color: '#0B0F1F', fontWeight: 700 }}>ALLI</strong>.
+                <strong style={{ color: '#0B0F1F', fontWeight: 700 }}>ALLY</strong>.
                 Affordable. Accessible. All through a chat.
               </motion.p>
 
