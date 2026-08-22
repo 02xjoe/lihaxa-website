@@ -19,7 +19,7 @@ const sections = [
   },
   {
     title: '3. Medical Disclaimer',
-    body: 'Lihaxa and Ally are not licensed medical providers and do not provide medical advice, diagnosis, or treatment. All AI-generated responses are informational only. Always consult a qualified healthcare professional before making medical decisions. In an emergency, contact your local emergency services immediately.',
+    body: 'Lihaxa is a digital health platform providing access to virtual telemedicine consultations with licensed doctors. While our AI triage companion, Ally, securely processes your initial screening data for informational guidance, it does not issue medical diagnoses. All official clinical assessments and prescriptions are handled strictly by human healthcare professionals.',
     highlight: true,
   },
   {
