@@ -77,7 +77,7 @@ const sections = [
   {
     title: '14. Contact',
     contact: true,
-    email: 'support@lihaxa.com',
+    email: 'hello@lihaxa.com',
   },
 ];
 
