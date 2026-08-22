@@ -97,7 +97,7 @@ export default function Navbar() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackCTAClick('Navbar — Chat with ALLY')}
+              onClick={() => trackCTAClick('Navbar — Chat with Ally')}
               style={{
                 display: 'inline-flex', alignItems: 'center', gap: '0.45rem',
                 padding: '0.6rem 1.25rem', borderRadius: '100px',
@@ -120,7 +120,7 @@ export default function Navbar() {
               }}
             >
               <WaIcon />
-              Chat with ALLY
+              Chat with Ally
             </a>
           </nav>
 
@@ -166,7 +166,7 @@ export default function Navbar() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackCTAClick('Mobile Nav — Chat with ALLY')}
+              onClick={() => trackCTAClick('Mobile Nav — Chat with Ally')}
               style={{
                 display: 'inline-flex', alignItems: 'center', gap: '0.5rem',
                 padding: '0.75rem 1.4rem', borderRadius: '100px',
@@ -177,7 +177,7 @@ export default function Navbar() {
               }}
             >
               <WaIcon />
-              Chat with ALLY
+              Chat with Ally
             </a>
           </div>
         )}

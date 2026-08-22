@@ -161,7 +161,7 @@ export default function Footer() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackCTAClick('Footer — Chat with ALLY')}
+              onClick={() => trackCTAClick('Footer — Chat with Ally')}
               style={{
                 display: 'inline-flex', alignItems: 'center', gap: '0.45rem',
                 padding: '0.55rem 1rem', borderRadius: '100px',
@@ -175,7 +175,7 @@ export default function Footer() {
               onMouseLeave={e => (e.currentTarget.style.background = '#25D36618')}
             >
               <WaIcon />
-              Chat with ALLY
+              Chat with Ally
             </a>
           </div>
         </div>

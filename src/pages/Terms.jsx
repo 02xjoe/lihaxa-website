@@ -82,14 +82,14 @@ export default function Terms() {
           >
             <p>
               By accessing or using Lihaxa — including our website (lihaxa.com) and WhatsApp-based
-              AI health companion (ALLY) — you agree to be bound by these Terms & Conditions.
+              AI health companion (Ally) — you agree to be bound by these Terms & Conditions.
               Please read them carefully before using our services.
             </p>
 
             <h2>1. Description of Service</h2>
             <p>Lihaxa provides:</p>
             <ul>
-              <li>AI-powered health guidance and triage via WhatsApp (ALLY)</li>
+              <li>AI-powered health guidance and triage via WhatsApp (Ally)</li>
               <li>Connection to verified, licensed healthcare professionals</li>
               <li>Digital wallet and payment services for consultations</li>
               <li>Informational health content via our website</li>
@@ -103,7 +103,7 @@ export default function Terms() {
 
             <h2>3. Medical Disclaimer</h2>
             <p>
-              Lihaxa and ALLY are <strong>not licensed medical providers</strong> and do not provide
+              Lihaxa and Ally are <strong>not licensed medical providers</strong> and do not provide
               medical advice, diagnosis, or treatment. All AI-generated responses are informational
               only. Always consult a qualified healthcare professional before making medical decisions.
               In an emergency, contact your local emergency services immediately.
@@ -142,7 +142,7 @@ export default function Terms() {
             <h2>8. Limitation of Liability</h2>
             <p>To the maximum extent permitted by law, Lihaxa is not liable for:</p>
             <ul>
-              <li>Medical outcomes arising from ALLY guidance or doctor consultations</li>
+              <li>Medical outcomes arising from Ally guidance or doctor consultations</li>
               <li>Errors, delays, or omissions by third-party providers</li>
               <li>Service interruptions, technical failures, or data loss</li>
               <li>Any indirect, incidental, or consequential damages</li>
@@ -158,7 +158,7 @@ export default function Terms() {
             <h2>10. Intellectual Property</h2>
             <p>
               All content, branding, technology, and intellectual property on Lihaxa — including
-              ALLY — belong exclusively to Lihaxa. You may not copy, reproduce, or distribute
+              Ally — belong exclusively to Lihaxa. You may not copy, reproduce, or distribute
               any part of the platform without prior written consent.
             </p>
 

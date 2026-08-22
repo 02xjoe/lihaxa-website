@@ -41,7 +41,7 @@ export default function CTA() {
 
         <motion.p initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.2 }}
           style={{ fontSize: '1.05rem', color: '#94A3B8', lineHeight: 1.75, marginBottom: '2.5rem' }}>
-          Start a free conversation with ALLY on WhatsApp. No account, no app, no waiting room — just real health guidance whenever you need it.
+          Start a free conversation with Ally on WhatsApp. No account, no app, no waiting room — just real health guidance whenever you need it.
         </motion.p>
 
         <motion.div initial={{ opacity: 0, scale: 0.95 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.3 }}
@@ -50,7 +50,7 @@ export default function CTA() {
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            onClick={() => trackCTAClick('CTA Section — Chat with ALLY')}
+            onClick={() => trackCTAClick('CTA Section — Chat with Ally')}
             style={{
               display: 'inline-flex', alignItems: 'center', gap: '0.6rem',
               padding: '1rem 2.25rem', borderRadius: '100px',
@@ -64,7 +64,7 @@ export default function CTA() {
             onMouseLeave={e => { e.currentTarget.style.background = '#25D366'; e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.boxShadow = '0 4px 20px rgba(37,211,102,0.4)'; }}
           >
             <WaIcon />
-            Chat with ALLY — it's free
+            Chat with Ally — it's free
           </a>
         </motion.div>
 
