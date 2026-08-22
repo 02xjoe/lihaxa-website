@@ -149,12 +149,12 @@ export default function Footer() {
           {/* Contact */}
           <div>
             <p style={{ fontSize: '0.75rem', fontWeight: 700, color: '#64748B', letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: '1rem' }}>Contact</p>
-            <a href="mailto:enquiries@lihaxa.com"
+            <a href="mailto:hello@lihaxa.com"
               style={{ display: 'block', color: '#94A3B8', fontSize: '0.875rem', textDecoration: 'none', marginBottom: '1rem', transition: 'color 0.15s' }}
               onMouseEnter={e => (e.target.style.color = '#fff')}
               onMouseLeave={e => (e.target.style.color = '#94A3B8')}
             >
-              enquiries@lihaxa.com
+              hello@lihaxa.com
             </a>
 
             <a
