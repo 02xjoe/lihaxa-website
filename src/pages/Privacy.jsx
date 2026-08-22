@@ -66,7 +66,7 @@ const sections = [
       'Withdraw consent to data processing at any time',
       'Lodge a complaint with a relevant data protection authority',
     ],
-    note: 'To exercise any of these rights, contact: enquiries@lihaxa.com',
+    note: 'To exercise any of these rights, contact: hello@lihaxa.com',
   },
   {
     title: '8. Medical Disclaimer',
@@ -157,8 +157,8 @@ function SectionCard({ section, index }) {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem', alignItems: 'center' }}>
           <p style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8 }}>
             Email:{' '}
-            <a href="mailto:enquiries@lihaxa.com" style={{ color: '#0080FF', textDecoration: 'none', fontWeight: 600 }}>
-              enquiries@lihaxa.com
+            <a href="mailto:hello@lihaxa.com" style={{ color: '#0080FF', textDecoration: 'none', fontWeight: 600 }}>
+              hello@lihaxa.com
             </a>
           </p>
           <p style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8 }}>
