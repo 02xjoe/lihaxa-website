@@ -106,26 +106,26 @@ function SectionCard({ section, index }) {
         fontSize: '1.1rem', fontWeight: 700,
         color: '#0B0F1F', marginBottom: '1rem',
         letterSpacing: '-0.01em',
+        textAlign: 'center',
       }}>
         {section.title}
       </h2>
 
       {section.body && (
-        <p style={{ fontSize: '0.9rem', color: '#475569', lineHeight: 1.8, marginBottom: section.items ? '1rem' : 0 }}>
+        <p style={{ fontSize: '0.9rem', color: '#475569', lineHeight: 1.8, marginBottom: section.items ? '1rem' : 0, textAlign: 'center' }}>
           {section.body}
         </p>
       )}
 
       {section.subsections && section.subsections.map((sub, i) => (
-        <div key={i} style={{ marginBottom: '1rem' }}>
+        <div key={i} style={{ marginBottom: '1rem', textAlign: 'center' }}>
           <p style={{ fontSize: '0.82rem', fontWeight: 700, color: '#0B0F1F', marginBottom: '0.5rem' }}>
             {sub.subtitle}
           </p>
           <ul style={{ paddingLeft: 0, margin: 0, listStyle: 'none' }}>
             {sub.items.map((item, j) => (
-              <li key={j} style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8, marginBottom: '0.2rem', display: 'flex', gap: '0.6rem', alignItems: 'flex-start' }}>
-                <span style={{ color: '#0080FF', fontWeight: 700, flexShrink: 0, marginTop: '2px' }}>—</span>
-                <span>{item}</span>
+              <li key={j} style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8, marginBottom: '0.2rem' }}>
+                {item}
               </li>
             ))}
           </ul>
@@ -135,8 +135,7 @@ function SectionCard({ section, index }) {
       {section.items && !section.subsections && (
         <ul style={{ paddingLeft: 0, margin: 0, listStyle: 'none' }}>
           {section.items.map((item, i) => (
-            <li key={i} style={{ fontSize: '0.87s5rem', color: '#475569', lineHeight: 1.8, marginBottom: '0.25rem', display: 'flex', gap: '0.6rem', alignItems: 'flex-start' }}>
-              <span style={{ color: '#0080FF', fontWeight: 700, flexShrink: 0, marginTop: '2px' }}>—</span>
+            <li key={i} style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8, marginBottom: '0.25rem', textAlign: 'center' }}>
               {item}
             </li>
           ))}
@@ -148,13 +147,14 @@ function SectionCard({ section, index }) {
           marginTop: '0.85rem',
           fontSize: '0.82rem', color: '#64748B',
           fontStyle: 'italic',
+          textAlign: 'center',
         }}>
           {section.note}
         </p>
       )}
 
       {section.contact && (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem', alignItems: 'center' }}>
           <p style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8 }}>
             Email:{' '}
             <a href="mailto:enquiries@lihaxa.com" style={{ color: '#0080FF', textDecoration: 'none', fontWeight: 600 }}>
@@ -212,6 +212,7 @@ export default function Privacy() {
               marginBottom: '1.5rem',
               position: 'relative',
               overflow: 'hidden',
+              textAlign: 'center',
             }}
           >
             <div aria-hidden style={{
@@ -259,6 +260,7 @@ export default function Privacy() {
               background: '#EEF5FF', border: '1px solid #CCE4FF',
               borderRadius: '16px', padding: '1.25rem 1.75rem',
               marginBottom: '1.5rem',
+              textAlign: 'center',
             }}
           >
             <p style={{ fontSize: '0.9rem', color: '#0055AA', lineHeight: 1.8, margin: 0 }}>
