@@ -69,7 +69,7 @@ const sections = [
     note: 'To exercise any of these rights, contact: hello@lihaxa.com',
   },
     {
-    title: '8. Medical Disclaimer & Clinical Data',
+    title: '8. Medical Disclaimer',
     body: 'Lihaxa is a digital health platform providing access to virtual telemedicine consultations with licensed doctors. While our AI triage companion, Ally, securely processes your initial screening data for informational guidance, it does not issue medical diagnoses. All official clinical assessments and prescriptions are handled strictly by human healthcare professionals.',
     },
     {
