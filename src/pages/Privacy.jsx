@@ -68,11 +68,11 @@ const sections = [
     ],
     note: 'To exercise any of these rights, contact: hello@lihaxa.com',
   },
-  {
-    title: '8. Medical Disclaimer',
-    body: 'Ally by Lihaxa provides informational health guidance only and does not replace professional medical advice, diagnosis, or treatment. Always consult a licensed healthcare provider for medical decisions.',
-  },
-  {
+    {
+    title: '8. Medical Disclaimer & Clinical Data',
+    body: 'Lihaxa is a digital health platform providing access to virtual telemedicine consultations with licensed doctors. While our AI triage companion, Ally, securely processes your initial screening data for informational guidance, it does not issue medical diagnoses. All official clinical assessments and prescriptions are handled strictly by human healthcare professionals.',
+    },
+    {
     title: '9. Third-Party Services',
     body: 'Our platform may integrate with third-party services including WhatsApp and payment providers. We are not responsible for the privacy practices of those third parties.',
   },
