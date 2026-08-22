@@ -12,7 +12,7 @@ const sections = [
       },
       {
         subtitle: 'Health Information',
-        items: ['Symptoms and medical concerns shared with ALLI', 'Consultation responses and AI-generated guidance'],
+        items: ['Symptoms and medical concerns shared with Ally', 'Consultation responses and AI-generated guidance'],
       },
       {
         subtitle: 'Transaction Information',
@@ -27,7 +27,7 @@ const sections = [
   {
     title: '2. How We Use Your Information',
     items: [
-      'Provide chatbot consultations and AI health guidance via ALLI',
+      'Provide chatbot consultations and AI health guidance via Ally',
       'Connect you with verified doctors, pharmacies, or labs',
       'Process payments and manage your digital wallet',
       'Improve our services and personalise your experience',
@@ -41,7 +41,7 @@ const sections = [
     items: [
       'Licensed doctors and healthcare professionals facilitating your consultation',
       'Pharmacies and laboratories fulfilling your orders',
-      'Payment processors and banking partners (Wema Bank)',
+      'Payment processors and banking partners',
       'Service providers who support the operation of our platform',
     ],
     note: 'All third parties are bound by confidentiality obligations.',
@@ -70,7 +70,7 @@ const sections = [
   },
   {
     title: '8. Medical Disclaimer',
-    body: 'ALLI by Lihaxa provides informational health guidance only and does not replace professional medical advice, diagnosis, or treatment. Always consult a licensed healthcare provider for medical decisions.',
+    body: 'Ally by Lihaxa provides informational health guidance only and does not replace professional medical advice, diagnosis, or treatment. Always consult a licensed healthcare provider for medical decisions.',
   },
   {
     title: '9. Third-Party Services',
@@ -123,8 +123,9 @@ function SectionCard({ section, index }) {
           </p>
           <ul style={{ paddingLeft: 0, margin: 0, listStyle: 'none' }}>
             {sub.items.map((item, j) => (
-              <li key={j} style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8, marginBottom: '0.2rem' }}>
-                {item}
+              <li key={j} style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8, marginBottom: '0.2rem', display: 'flex', gap: '0.6rem', alignItems: 'flex-start' }}>
+                <span style={{ color: '#0080FF', fontWeight: 700, flexShrink: 0, marginTop: '2px' }}>—</span>
+                <span>{item}</span>
               </li>
             ))}
           </ul>
@@ -134,8 +135,8 @@ function SectionCard({ section, index }) {
       {section.items && !section.subsections && (
         <ul style={{ paddingLeft: 0, margin: 0, listStyle: 'none' }}>
           {section.items.map((item, i) => (
-            <li key={i} style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8, marginBottom: '0.25rem', display: 'flex', gap: '0.6rem', alignItems: 'flex-start' }}>
-  <span style={{ color: '#0080FF', fontWeight: 700, flexShrink: 0, marginTop: '2px' }}>—</span>
+            <li key={i} style={{ fontSize: '0.87s5rem', color: '#475569', lineHeight: 1.8, marginBottom: '0.25rem', display: 'flex', gap: '0.6rem', alignItems: 'flex-start' }}>
+              <span style={{ color: '#0080FF', fontWeight: 700, flexShrink: 0, marginTop: '2px' }}>—</span>
               {item}
             </li>
           ))}
@@ -193,7 +194,7 @@ export default function Privacy() {
               fontSize: '0.85rem', fontWeight: 600, marginBottom: '2rem',
             }}>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <polyline points="15 18 9 12 15 6"/>
+                <polyline points="15 18 9 12 15 6" />
               </svg>
               Back to home
             </Link>
@@ -230,7 +231,7 @@ export default function Privacy() {
               padding: '0.3rem 0.85rem', marginBottom: '1rem',
             }}>
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
               </svg>
               <span style={{ fontSize: '0.72rem', fontWeight: 700, color: '#fff', letterSpacing: '0.05em' }}>Legal</span>
             </div>
@@ -263,7 +264,7 @@ export default function Privacy() {
             <p style={{ fontSize: '0.9rem', color: '#0055AA', lineHeight: 1.8, margin: 0 }}>
               Lihaxa respects your privacy and is committed to protecting your personal and health-related information.
               This policy explains how we collect, use, disclose, and safeguard your information when you use our services,
-              including our website and WhatsApp-based AI companion <strong>ALLI</strong>.
+              including our website and WhatsApp-based AI companion <strong>Ally</strong>.
             </p>
           </motion.div>
 

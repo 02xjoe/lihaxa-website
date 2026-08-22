@@ -4,12 +4,12 @@ import { ArrowRight } from 'lucide-react';
 import { trackCTAClick, observeSection } from '../utils/analytics';
 
 const WHATSAPP_URL =
-  'https://wa.me/14155238886?text=Hi%20ALLI%2C%20I%20need%20health%20guidance';
+  'https://wa.me/14155238886?text=Hi%20Ally%2C%20I%20need%20health%20guidance';
 const CHAT_MESSAGES = [
   { from: 'user', text: 'I have a headache and slight fever.' },
-  { from: 'alli', text: 'How long have you had these symptoms?' },
+  { from: 'Ally', text: 'How long have you had these symptoms?' },
   { from: 'user', text: 'About 2 days now.' },
-  { from: 'alli', text: "Based on what you've shared, I'd recommend a consult. Want me to connect you to a verified doctor? 💙" },
+  { from: 'Ally', text: "Based on what you've shared, I'd recommend a consult. Want me to connect you to a verified doctor? 💙" },
 ];
 
 const WaIcon = () => (

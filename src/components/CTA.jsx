@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { trackCTAClick, observeSection } from '../utils/analytics';
 
 const WHATSAPP_URL =
-  'https://wa.me/2348000000000?text=Hi%20ALLI%2C%20I%20need%20health%20guidance';
+  'https://wa.me/2348000000000?text=Hi%20Ally%2C%20I%20need%20health%20guidance';
 
 const WaIcon = () => (
   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style={{ flexShrink: 0 }}>
