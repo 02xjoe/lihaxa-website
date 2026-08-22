@@ -12,11 +12,11 @@ const sections = [
       },
       {
         subtitle: 'Health Information',
-        items: ['Symptoms and medical concerns shared with Ally', 'Consultation responses and AI-generated guidance'],
+        items: ['Symptoms and medical concerns shared with ALLI', 'Consultation responses and AI-generated guidance'],
       },
       {
         subtitle: 'Transaction Information',
-        items: ['Payment details (processed via Rubies Bank)', 'Wallet balances and transaction history'],
+        items: ['Payment details (processed via secure third-party providers)', 'Wallet balances and transaction history'],
       },
       {
         subtitle: 'Technical Data',
@@ -27,7 +27,7 @@ const sections = [
   {
     title: '2. How We Use Your Information',
     items: [
-      'Provide chatbot consultations and AI health guidance via Ally',
+      'Provide chatbot consultations and AI health guidance via ALLI',
       'Connect you with verified doctors, pharmacies, or labs',
       'Process payments and manage your digital wallet',
       'Improve our services and personalise your experience',
@@ -41,7 +41,7 @@ const sections = [
     items: [
       'Licensed doctors and healthcare professionals facilitating your consultation',
       'Pharmacies and laboratories fulfilling your orders',
-      'Payment processors and banking partners (Rubies Bank)',
+      'Payment processors and banking partners (Wema Bank)',
       'Service providers who support the operation of our platform',
     ],
     note: 'All third parties are bound by confidentiality obligations.',
@@ -66,11 +66,11 @@ const sections = [
       'Withdraw consent to data processing at any time',
       'Lodge a complaint with a relevant data protection authority',
     ],
-    note: 'To exercise any of these rights, contact: hello@lihaxa.com',
+    note: 'To exercise any of these rights, contact: enquiries@lihaxa.com',
   },
   {
     title: '8. Medical Disclaimer',
-    body: 'Ally by Lihaxa provides informational health guidance only and does not replace professional medical advice, diagnosis, or treatment. Always consult a licensed healthcare provider for medical decisions.',
+    body: 'ALLI by Lihaxa provides informational health guidance only and does not replace professional medical advice, diagnosis, or treatment. Always consult a licensed healthcare provider for medical decisions.',
   },
   {
     title: '9. Third-Party Services',
@@ -136,7 +136,6 @@ function SectionCard({ section, index }) {
           {section.items.map((item, i) => (
             <li key={i} style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8, marginBottom: '0.25rem', display: 'flex', gap: '0.6rem', alignItems: 'flex-start' }}>
   <span style={{ color: '#0080FF', fontWeight: 700, flexShrink: 0, marginTop: '2px' }}>—</span>
-  <span>
               {item}
             </li>
           ))}
@@ -157,8 +156,8 @@ function SectionCard({ section, index }) {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
           <p style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8 }}>
             Email:{' '}
-            <a href="mailto:hello@lihaxa.com" style={{ color: '#0080FF', textDecoration: 'none', fontWeight: 600 }}>
-              hello@lihaxa.com
+            <a href="mailto:enquiries@lihaxa.com" style={{ color: '#0080FF', textDecoration: 'none', fontWeight: 600 }}>
+              enquiries@lihaxa.com
             </a>
           </p>
           <p style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8 }}>
@@ -264,7 +263,7 @@ export default function Privacy() {
             <p style={{ fontSize: '0.9rem', color: '#0055AA', lineHeight: 1.8, margin: 0 }}>
               Lihaxa respects your privacy and is committed to protecting your personal and health-related information.
               This policy explains how we collect, use, disclose, and safeguard your information when you use our services,
-              including our website and WhatsApp-based AI companion <strong>Ally</strong>.
+              including our website and WhatsApp-based AI companion <strong>ALLI</strong>.
             </p>
           </motion.div>
 
