@@ -139,7 +139,7 @@ function SectionCard({ section, index }) {
           )}
 
           {section.items && (
-            <ul style={{ paddingLeft: '1.25rem', margin: 0 }}>
+            <ul style={{ paddingLeft: 0, margin: 0, listStyle: 'none' }}>
               {section.items.map((item, i) => (
                 <li key={i} style={{
                   fontSize: '0.875rem',

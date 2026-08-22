@@ -121,7 +121,7 @@ function SectionCard({ section, index }) {
           <p style={{ fontSize: '0.82rem', fontWeight: 700, color: '#0B0F1F', marginBottom: '0.5rem' }}>
             {sub.subtitle}
           </p>
-          <ul style={{ paddingLeft: '1.25rem', margin: 0 }}>
+          <ul style={{ paddingLeft: 0, margin: 0, listStyle: 'none' }}>
             {sub.items.map((item, j) => (
               <li key={j} style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8, marginBottom: '0.2rem' }}>
                 {item}
@@ -132,9 +132,11 @@ function SectionCard({ section, index }) {
       ))}
 
       {section.items && !section.subsections && (
-        <ul style={{ paddingLeft: '1.25rem', margin: 0 }}>
+        <ul style={{ paddingLeft: 0, margin: 0, listStyle: 'none' }}>
           {section.items.map((item, i) => (
-            <li key={i} style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8, marginBottom: '0.25rem' }}>
+            <li key={i} style={{ fontSize: '0.875rem', color: '#475569', lineHeight: 1.8, marginBottom: '0.25rem', display: 'flex', gap: '0.6rem', alignItems: 'flex-start' }}>
+  <span style={{ color: '#0080FF', fontWeight: 700, flexShrink: 0, marginTop: '2px' }}>—</span>
+  <span>
               {item}
             </li>
           ))}
