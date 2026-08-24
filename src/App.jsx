@@ -19,6 +19,15 @@ function PageTracker() {
   return null;
 }
 
+function ChatRedirect() {
+  useEffect(() => {
+    window.location.replace(
+      'https://wa.me/447587428085?text=Hi%20Ally%2C%20I%20need%20health%20guidance'
+    );
+  }, []);
+  return null;
+}
+
 export default function App() {
   return (
     <BrowserRouter>
@@ -29,6 +38,7 @@ export default function App() {
           <Route path="/"        element={<Home />} />
           <Route path="/terms"   element={<Terms />} />
           <Route path="/privacy" element={<Privacy />} />
+          <Route path="/chat"    element={<ChatRedirect />} />
         </Routes>
       </main>
       <Footer />
