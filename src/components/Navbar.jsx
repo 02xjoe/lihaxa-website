@@ -4,7 +4,7 @@ import { Menu, X } from 'lucide-react';
 import { trackCTAClick, trackNavClick } from '../utils/analytics';
 
 const WHATSAPP_URL =
-  'https://wa.me/+14155238886?text=Hi%20ALLY%2C%20I%20need%20health%20guidance';
+  'https://wa.me/447587428085?text=Hi%20Ally%2C%20I%20need%20health%20guidance';
 
 const navLinks = [
   { label: 'How It Works', href: '/#how-it-works' },
