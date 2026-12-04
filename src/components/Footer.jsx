@@ -98,7 +98,7 @@ export default function Footer() {
               </span>
             </Link>
 
-            <p style={{ fontSize: '0.85rem', color: '#475569', lineHeight: 1.7, maxWidth: '220px', marginBottom: '1.25rem' }}>
+            <p style={{ fontSize: '0.85rem', color: '#94A3B8', lineHeight: 1.7, maxWidth: '220px', marginBottom: '1.25rem' }}>
               Smarter, accessible healthcare — right inside WhatsApp.
             </p>
 
@@ -117,11 +117,11 @@ export default function Footer() {
                     background: 'rgba(255,255,255,0.06)',
                     border: '1px solid rgba(255,255,255,0.08)',
                     display: 'flex', alignItems: 'center', justifyContent: 'center',
-                    color: '#64748B', textDecoration: 'none',
+                    color: '#94A3B8', textDecoration: 'none',
                     transition: 'background 0.2s, color 0.2s',
                   }}
                   onMouseEnter={e => { e.currentTarget.style.background = 'rgba(255,255,255,0.12)'; e.currentTarget.style.color = '#fff'; }}
-                  onMouseLeave={e => { e.currentTarget.style.background = 'rgba(255,255,255,0.06)'; e.currentTarget.style.color = '#64748B'; }}
+                  onMouseLeave={e => { e.currentTarget.style.background = 'rgba(255,255,255,0.06)'; e.currentTarget.style.color = '#94A3B8'; }}
                 >
                   {icon}
                 </a>
@@ -131,7 +131,7 @@ export default function Footer() {
 
           {/* Product links */}
           <div>
-            <p style={{ fontSize: '0.75rem', fontWeight: 700, color: '#64748B', letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: '1rem' }}>Product</p>
+            <p style={{ fontSize: '0.75rem', fontWeight: 700, color: '#94A3B8', letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: '1rem' }}>Product</p>
             {[
               { label: 'How It Works', href: '/#how-it-works' },
               { label: 'Why Lihaxa',   href: '/#why-lihaxa'   },
@@ -148,7 +148,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <p style={{ fontSize: '0.75rem', fontWeight: 700, color: '#64748B', letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: '1rem' }}>Contact</p>
+            <p style={{ fontSize: '0.75rem', fontWeight: 700, color: '#94A3B8', letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: '1rem' }}>Contact</p>
             <a href="mailto:hello@lihaxa.com"
               style={{ display: 'block', color: '#94A3B8', fontSize: '0.875rem', textDecoration: 'none', marginBottom: '1rem', transition: 'color 0.15s' }}
               onMouseEnter={e => (e.target.style.color = '#fff')}
@@ -183,21 +183,21 @@ export default function Footer() {
         {/* Bottom bar */}
         <div style={{ maxWidth: '1200px', margin: '0 auto', paddingTop: '1.5rem', borderTop: '1px solid rgba(255,255,255,0.06)' }}>
           <div className="footer-bottom-inner">
-            <p style={{ fontSize: '0.8rem', color: '#475569', margin: 0 }}>
+            <p style={{ fontSize: '0.8rem', color: '#94A3B8', margin: 0 }}>
               © {new Date().getFullYear()} Lihaxa. All rights reserved.
             </p>
             <div style={{ display: 'flex', gap: '1.5rem' }}>
               <Link to="/privacy"
                 onClick={() => trackNavClick('footer-privacy')}
-                style={{ fontSize: '0.8rem', color: '#475569', textDecoration: 'none', transition: 'color 0.15s' }}
-                onMouseEnter={e => (e.target.style.color = '#94A3B8')}
-                onMouseLeave={e => (e.target.style.color = '#475569')}
+                style={{ fontSize: '0.8rem', color: '#94A3B8', textDecoration: 'none', transition: 'color 0.15s' }}
+                onMouseEnter={e => (e.target.style.color = '#fff')}
+                onMouseLeave={e => (e.target.style.color = '#94A3B8')}
               >Privacy Policy</Link>
               <Link to="/terms"
                 onClick={() => trackNavClick('footer-terms')}
-                style={{ fontSize: '0.8rem', color: '#475569', textDecoration: 'none', transition: 'color 0.15s' }}
-                onMouseEnter={e => (e.target.style.color = '#94A3B8')}
-                onMouseLeave={e => (e.target.style.color = '#475569')}
+                style={{ fontSize: '0.8rem', color: '#94A3B8', textDecoration: 'none', transition: 'color 0.15s' }}
+                onMouseEnter={e => (e.target.style.color = '#fff')}
+                onMouseLeave={e => (e.target.style.color = '#94A3B8')}
               >Terms &amp; Conditions</Link>
             </div>
           </div>
