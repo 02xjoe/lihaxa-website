@@ -37,8 +37,7 @@ export default function HowItWorks() {
     <section
       id="how-it-works"
       ref={sectionRef}
-      className="section"
-      style={{ background: '#fff' }}
+      style={{ padding: '6rem 1.5rem', background: '#fff' }}
     >
       <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
 
@@ -61,8 +60,8 @@ export default function HowItWorks() {
             How It Works
           </p>
           <h2
-            className="font-display"
             style={{
+              fontFamily:    '"Fraunces", Georgia, serif',
               fontSize:      'clamp(2rem, 4vw, 3rem)',
               fontWeight:    700,
               color:         '#0B0F1F',
@@ -106,7 +105,7 @@ export default function HowItWorks() {
                 fontSize:   '5rem',
                 fontWeight: 900,
                 color:      step.bg,
-                fontFamily: 'var(--font-display)',
+                fontFamily: '"Fraunces", Georgia, serif',
                 lineHeight: 1,
                 userSelect: 'none',
                 pointerEvents: 'none',
