@@ -3,7 +3,7 @@
  * Replace G-XXXXXXXXXX in index.html with your real Measurement ID.
  *
  * Events tracked:
- *  - page_view        (automatic via GA4 config)
+ *  - page_view        when the route changes (tracked by PageTracker in App.jsx)
  *  - cta_click        when any CTA / WhatsApp button is clicked
  *  - section_view     when a section enters the viewport (via IntersectionObserver)
  *  - nav_click        navbar link clicks
