@@ -27,7 +27,7 @@ function BenefitCard({ benefit, delay }) {
       style={{
         background: '#fff', border: '1px solid #E2E8F3',
         borderRadius: '20px', padding: '1.75rem',
-        transition: 'box-shadow 0.25s ease', cursor: 'default',
+        transition: 'box-shadow 0.25s ease', cursor: 'default', textAlign: 'left',
       }}
     >
       <div style={{
@@ -71,7 +71,7 @@ export default function WhyLihaxa() {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}
             style={{ marginBottom: '4rem' }}>
             <p style={{ fontSize: '0.8rem', fontWeight: 700, color: '#0080FF', letterSpacing: '0.1em', textTransform: 'uppercase', marginBottom: '0.75rem' }}>Why Lihaxa</p>
-            <h2 style={{ fontFamily: '"Fraunces", Georgia, serif', fontSize: 'clamp(2rem, 4vw, 3rem)', fontWeight: 700, color: '#0B0F1F', letterSpacing: '-0.03em', lineHeight: 1.2, maxWidth: '520px' }}>
+            <h2 style={{ fontFamily: '"Fraunces", Georgia, serif', fontSize: 'clamp(2rem, 4vw, 3rem)', fontWeight: 700, color: '#0B0F1F', letterSpacing: '-0.03em', lineHeight: 1.2, maxWidth: '520px', marginBottom: '8px' }}>
               Healthcare built for{' '}
               <span style={{ color: '#28BD66' }}>real life</span>.
             </h2>
