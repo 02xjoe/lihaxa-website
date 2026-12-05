@@ -144,7 +144,6 @@ export default function Hero() {
           .hero-grid { grid-template-columns: 1fr !important; }
           .hero-chat-col { order: 2; }
           .hero-text-col { order: 1; }
-          .hero-copy-motion { opacity: 1 !important; transform: none !important; }
         }
       `}</style>
 
