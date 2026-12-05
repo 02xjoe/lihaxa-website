@@ -30,7 +30,7 @@ function BenefitCard({ benefit, delay }) {
         transition: 'box-shadow 0.25s ease', cursor: 'default',
       }}
     >
-      <div style={{
+      <div className="benefit-card-icon" style={{
         width: '44px', height: '44px', borderRadius: '12px',
         background: benefit.bg, display: 'flex', alignItems: 'center',
         justifyContent: 'center', marginBottom: '1rem',
@@ -61,6 +61,7 @@ export default function WhyLihaxa() {
         }
         @media (max-width: 768px) {
           .why-grid { grid-template-columns: 1fr !important; gap: 2rem !important; }
+          .benefit-card-icon { margin-left: auto; margin-right: auto; }
         }
       `}</style>
 
