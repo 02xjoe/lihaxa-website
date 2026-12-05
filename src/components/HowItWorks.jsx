@@ -68,6 +68,7 @@ export default function HowItWorks() {
               color:         '#0B0F1F',
               letterSpacing: '-0.03em',
               lineHeight:    1.2,
+              marginBottom:  '8px',
             }}
           >
             Three steps to{' '}
@@ -96,6 +97,7 @@ export default function HowItWorks() {
                 borderRadius:'24px',
                 padding:    '2.25rem',
                 overflow:   'hidden',
+                textAlign:  'left',
               }}
             >
               {/* Step number (background watermark) */}

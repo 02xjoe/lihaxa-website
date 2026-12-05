@@ -41,7 +41,7 @@ function ChatBubble({ msg, visible }) {
         borderRadius: isUser ? '14px 14px 4px 14px' : '14px 14px 14px 4px',
         background: isUser ? '#0080FF' : '#fff',
         color: isUser ? '#fff' : '#0B0F1F',
-        fontSize: '0.82rem', lineHeight: 1.5,
+        fontSize: '0.82rem', lineHeight: 1.5, textAlign: 'left',
         boxShadow: isUser ? 'none' : '0 1px 6px rgba(0,0,0,0.08)',
       }}>{msg.text}</div>
     </motion.div>
@@ -75,7 +75,7 @@ function ChatMockup() {
           color: '#fff', fontWeight: 800, fontSize: '0.8rem',
           fontFamily: '"Fraunces", Georgia, serif', flexShrink: 0,
         }}>A</div>
-        <div>
+        <div style={{ textAlign: 'left' }}>
           <div style={{ fontWeight: 700, fontSize: '0.85rem', color: '#0B0F1F' }}>Ally by Lihaxa</div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '4px', fontSize: '0.72rem', color: '#28BD66', fontWeight: 600 }}>
             <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#28BD66', display: 'inline-block' }} />
@@ -117,7 +117,7 @@ function ChatMockup() {
         background: '#fff', borderTop: '1px solid #E8EDF4',
         padding: '0.7rem 1rem', display: 'flex', alignItems: 'center', gap: '0.5rem',
       }}>
-        <div style={{ flex: 1, background: '#F0F4F8', borderRadius: '100px', padding: '0.5rem 0.9rem', fontSize: '0.8rem', color: '#94A3B8' }}>Message</div>
+        <div style={{ flex: 1, background: '#F0F4F8', borderRadius: '100px', padding: '0.5rem 0.9rem', fontSize: '0.8rem', color: '#94A3B8', textAlign: 'left' }}>Message</div>
         <div style={{ width: 32, height: 32, borderRadius: '50%', background: '#25D366', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>
         </div>
@@ -140,6 +140,7 @@ export default function Hero() {
           align-items: center;
         }
         .hero-chat-col { display: flex; justify-content: center; align-items: center; }
+        .hero-text-col { text-align: left; }
         @media (max-width: 768px) {
           .hero-grid { grid-template-columns: 1fr !important; }
           .hero-chat-col { order: 2; }
