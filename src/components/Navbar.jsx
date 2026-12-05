@@ -67,7 +67,7 @@ export default function Navbar() {
             onClick={() => trackNavClick('logo')}
             style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '0.5rem' }}
           >
-           <img src="./lihaxa-logo.png" alt="Lihaxa" style={{ height: '32px', width: 'auto' }} />
+           <img src="/lihaxa-logo.png" alt="Lihaxa" width={128} height={128} style={{ height: '32px', width: 'auto' }} />
             <span style={{
               fontFamily: '"Fraunces", Georgia, serif',
               fontSize: '1.45rem', fontWeight: 700,
