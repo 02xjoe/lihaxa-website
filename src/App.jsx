@@ -6,6 +6,7 @@ import Home from './pages/Home';
 import Terms from './pages/Terms';
 import Privacy from './pages/Privacy';
 import { trackEvent } from './utils/analytics';
+import { WHATSAPP_URL } from './constants';
 
 function PageTracker() {
   const location = useLocation();
@@ -21,9 +22,7 @@ function PageTracker() {
 
 function ChatRedirect() {
   useEffect(() => {
-    window.location.replace(
-      'https://wa.me/447587428085?text=Hi%20Ally%2C%20I%20need%20health%20guidance'
-    );
+    window.location.replace(WHATSAPP_URL);
   }, []);
   return null;
 }
