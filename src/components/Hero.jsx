@@ -162,20 +162,20 @@ export default function Hero() {
 
             {/* Left: text */}
             <div className="hero-text-col">
-              <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}
+              <motion.div className="hero-copy-motion" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}
                 style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', background: '#EEF5FF', borderRadius: '100px', padding: '0.4rem 1rem', marginBottom: '1.5rem', border: '1px solid #CCE4FF' }}>
                 <span style={{ width: 8, height: 8, borderRadius: '50%', background: '#28BD66', display: 'inline-block' }} />
                 <span style={{ fontSize: '0.8rem', fontWeight: 600, color: '#0080FF', letterSpacing: '0.01em' }}>Now live in Nigeria</span>
               </motion.div>
 
-              <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.1 }}
+              <motion.h1 className="hero-copy-motion" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.1 }}
                 style={{ fontFamily: '"Fraunces", Georgia, serif', fontSize: 'clamp(2.4rem, 5.5vw, 4.4rem)', fontWeight: 800, lineHeight: 1.1, letterSpacing: '-0.03em', color: '#0B0F1F', marginBottom: '1.5rem' }}>
                 Real doctors.{' '}
                 <span style={{ color: '#0080FF' }}>Right inside</span>{' '}
                 WhatsApp.
               </motion.h1>
 
-              <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.2 }}
+              <motion.p className="hero-copy-motion" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.2 }}
                 style={{ fontSize: '1.05rem', color: '#475569', lineHeight: 1.75, marginBottom: '2.5rem', maxWidth: '500px' }}>
                 Lihaxa connects you to verified doctors in minutes, powered by our AI health companion{' '}
                 <strong style={{ color: '#0B0F1F', fontWeight: 700 }}>Ally</strong>.
@@ -183,7 +183,7 @@ export default function Hero() {
               </motion.p>
 
               {/* CTAs */}
-              <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }}
+              <motion.div className="hero-copy-motion" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }}
                 style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', alignItems: 'center', marginBottom: '0' }}>
 
                 <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer"
@@ -224,7 +224,7 @@ export default function Hero() {
               </motion.div>
 
               {/* Trust + compliance */}
-              <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.7 }}
+              <motion.div className="hero-copy-motion" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.7 }}
                 style={{ marginTop: '1.75rem', display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
                 <p style={{ fontSize: '0.82rem', color: '#94A3B8', display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#28BD66" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>

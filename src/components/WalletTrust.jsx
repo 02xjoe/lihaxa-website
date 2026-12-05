@@ -71,6 +71,14 @@ export default function WalletTrust() {
         @media (max-width: 768px) {
           .wallet-trust-grid { grid-template-columns: 1fr !important; }
           .wallet-powered-row { justify-content: center; text-align: center; }
+          .wallet-trust-card {
+            flex-direction: column;
+            align-items: center !important;
+            text-align: center;
+          }
+          .wallet-trust-icon { margin: 0 auto; }
+          .wallet-trust-copy { width: 100%; }
+          .wallet-disclaimer { justify-content: center; text-align: center; }
         }
       `}</style>
 
@@ -193,6 +201,7 @@ export default function WalletTrust() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.5, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] }}
+                className="wallet-trust-card"
                 style={{
                   background: '#F8FAFF',
                   border: '1px solid #E2E8F3',
@@ -203,7 +212,7 @@ export default function WalletTrust() {
                   alignItems: 'flex-start',
                 }}
               >
-                <div style={{
+                <div className="wallet-trust-icon" style={{
                   width: '44px', height: '44px', borderRadius: '12px',
                   background: point.bg,
                   display: 'flex', alignItems: 'center', justifyContent: 'center',
@@ -211,7 +220,7 @@ export default function WalletTrust() {
                 }}>
                   {point.icon}
                 </div>
-                <div>
+                <div className="wallet-trust-copy">
                   <h3 style={{
                     fontSize: '0.95rem', fontWeight: 700,
                     color: '#0B0F1F', marginBottom: '0.4rem',
@@ -229,6 +238,7 @@ export default function WalletTrust() {
 
           {/* Bottom note */}
           <motion.p
+            className="wallet-disclaimer"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}

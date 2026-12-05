@@ -115,7 +115,7 @@ export default function HowItWorks() {
               </div>
 
               {/* Emoji icon */}
-              <div style={{
+              <div className="step-icon" style={{
                 width:          '56px',
                 height:         '56px',
                 borderRadius:   '16px',
@@ -192,6 +192,7 @@ export default function HowItWorks() {
         <style>{`
           @media (max-width: 768px) {
             .step-arrow { display: none; }
+            .step-icon { margin-left: auto; margin-right: auto; }
           }
         `}</style>
       </div>
