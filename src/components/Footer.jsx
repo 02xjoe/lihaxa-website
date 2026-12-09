@@ -92,7 +92,7 @@ export default function Footer() {
               style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem' }}
               onClick={() => trackNavClick('footer-logo')}
             >             
-             <img src="./lihaxa-logo.png" alt="Lihaxa" style={{ height: '32px', width: 'auto' , borderRadius: '8px' }} />   
+             <img src="/lihaxa-logo.png" alt="Lihaxa" width={128} height={128} style={{ height: '32px', width: 'auto' , borderRadius: '8px' }} />
               <span style={{ fontFamily: '"Fraunces", Georgia, serif', fontSize: '1.3rem', fontWeight: 700, color: '#0080FF', letterSpacing: '-0.03em' }}>
                 Lihaxa
               </span>
