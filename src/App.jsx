@@ -10,11 +10,16 @@ import { trackEvent } from './utils/analytics';
 function PageTracker() {
   const location = useLocation();
   useEffect(() => {
-    trackEvent('page_view', {
-      page_path: location.pathname,
-      page_title: document.title,
+    const frameId = window.requestAnimationFrame(() => {
+      trackEvent('page_view', {
+        page_path: location.pathname,
+        page_title: document.title,
+        page_location: window.location.href,
+      });
     });
     window.scrollTo({ top: 0, behavior: 'instant' });
+
+    return () => window.cancelAnimationFrame(frameId);
   }, [location.pathname]);
   return null;
 }
