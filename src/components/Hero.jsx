@@ -111,7 +111,7 @@ function ChatMockup() {
         background: '#fff', borderTop: '1px solid #E8EDF4',
         padding: '0.7rem 1rem', display: 'flex', alignItems: 'center', gap: '0.5rem',
       }}>
-        <div style={{ flex: 1, background: '#F0F4F8', borderRadius: '100px', padding: '0.5rem 0.9rem', fontSize: '0.8rem', color: '#94A3B8' }}>Message</div>
+        <div style={{ flex: 1, background: '#F0F4F8', borderRadius: '100px', padding: '0.5rem 0.9rem', fontSize: '0.8rem', color: '#64748B' }}>Message</div>
         <div style={{ width: 32, height: 32, borderRadius: '50%', background: '#25D366', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>
         </div>
@@ -220,7 +220,7 @@ export default function Hero() {
               {/* Trust + compliance */}
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.7 }}
                 style={{ marginTop: '1.75rem', display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-                <p style={{ fontSize: '0.82rem', color: '#94A3B8', display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+                <p style={{ fontSize: '0.82rem', color: '#64748B', display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#28BD66" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
                   No app download needed &nbsp;·&nbsp;
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#28BD66" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>

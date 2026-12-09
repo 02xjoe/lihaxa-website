@@ -62,7 +62,7 @@ export default function CTA() {
         </motion.div>
 
         <motion.p initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} transition={{ delay: 0.5 }}
-          style={{ marginTop: '1.5rem', fontSize: '0.8rem', color: '#475569' }}>
+          style={{ marginTop: '1.5rem', fontSize: '0.8rem', color: '#94A3B8' }}>
           Available on any phone with WhatsApp. No registration required.
         </motion.p>
       </div>

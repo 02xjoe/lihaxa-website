@@ -140,7 +140,7 @@ export default function WalletTrust() {
                   }}
                 />
                 <div>
-                  <span style={{ fontSize: '0.72rem', fontWeight: 600, color: '#94A3B8', display: 'block', lineHeight: 1 }}>
+                  <span style={{ fontSize: '0.72rem', fontWeight: 600, color: '#64748B', display: 'block', lineHeight: 1 }}>
                     Wallet powered by
                   </span>
                   <span style={{ fontSize: '0.9rem', fontWeight: 800, color: '#0B0F1F', letterSpacing: '-0.01em' }}>
@@ -236,14 +236,14 @@ export default function WalletTrust() {
             style={{
               marginTop: '2rem',
               fontSize: '0.8rem',
-              color: '#94A3B8',
+              color: '#64748B',
               display: 'flex',
               alignItems: 'center',
               gap: '0.4rem',
               flexWrap: 'wrap',
             }}
           >
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#64748B" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <circle cx="12" cy="12" r="10"/>
               <line x1="12" y1="8" x2="12" y2="12"/>
               <line x1="12" y1="16" x2="12.01" y2="16"/>
