@@ -63,7 +63,11 @@ export default function Footer() {
         }
         @media (max-width: 768px) {
           .footer-grid { grid-template-columns: 1fr !important; }
-          .footer-bottom-inner { flex-direction: column; align-items: flex-start; }
+          .footer-grid > div { text-align: center; }
+          .footer-grid > div:first-child > a { justify-content: center; }
+          .footer-grid > div:first-child > p { margin-left: auto; margin-right: auto; }
+          .footer-grid > div:first-child > div { justify-content: center; }
+          .footer-bottom-inner { flex-direction: column; align-items: center; text-align: center; }
         }
         @media (max-width: 480px) {
           .footer-grid { grid-template-columns: 1fr !important; }
@@ -74,6 +78,7 @@ export default function Footer() {
         background:  '#0B0F1F',
         borderTop:   '1px solid rgba(255,255,255,0.06)',
         padding:     '3rem 1.5rem 1.5rem',
+        textAlign:   'left',
       }}>
         <div className="footer-grid">
 

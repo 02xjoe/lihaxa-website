@@ -187,7 +187,7 @@ export default function Privacy() {
         <div style={{ maxWidth: '780px', margin: '0 auto' }}>
 
           {/* Back link */}
-          <motion.div initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.4 }}>
+          <motion.div initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.4 }} style={{ textAlign: 'center' }}>
             <Link to="/" style={{
               display: 'inline-flex', alignItems: 'center', gap: '0.4rem',
               color: '#0080FF', textDecoration: 'none',
