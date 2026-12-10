@@ -106,7 +106,7 @@ function SectionCard({ section, index }) {
             </svg>
           </div>
         )}
-        <div style={{ flex: 1 }}>
+        <div style={{ flex: 1, textAlign: 'center' }}>
           <h2 style={{
             fontFamily: '"Fraunces", Georgia, serif',
             fontSize: '1.1rem', fontWeight: 700,
@@ -188,7 +188,7 @@ export default function Terms() {
         <div style={{ maxWidth: '780px', margin: '0 auto' }}>
 
           {/* Back link */}
-          <motion.div initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.4 }}>
+          <motion.div initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.4 }} style={{ textAlign: 'center' }}>
             <Link to="/" style={{
               display: 'inline-flex', alignItems: 'center', gap: '0.4rem',
               color: '#0080FF', textDecoration: 'none',
@@ -213,6 +213,7 @@ export default function Terms() {
               marginBottom: '1.5rem',
               position: 'relative',
               overflow: 'hidden',
+              textAlign: 'center',
             }}
           >
             <div aria-hidden style={{
@@ -261,6 +262,7 @@ export default function Terms() {
               background: '#EEF5FF', border: '1px solid #CCE4FF',
               borderRadius: '16px', padding: '1.25rem 1.75rem',
               marginBottom: '1.5rem',
+              textAlign: 'center',
             }}
           >
             <p style={{ fontSize: '0.9rem', color: '#0055AA', lineHeight: 1.8, margin: 0 }}>

@@ -211,7 +211,7 @@ export default function WalletTrust() {
                 }}>
                   {point.icon}
                 </div>
-                <div>
+                <div style={{ textAlign: 'left' }}>
                   <h3 style={{
                     fontSize: '0.95rem', fontWeight: 700,
                     color: '#0B0F1F', marginBottom: '0.4rem',

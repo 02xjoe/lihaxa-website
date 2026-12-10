@@ -38,7 +38,7 @@ export default function About() {
           <div className="about-grid">
 
             {/* Left: text */}
-            <div>
+            <div style={{ textAlign: 'left' }}>
               <motion.p initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }}
                 style={{ fontSize: '0.8rem', fontWeight: 700, color: '#0080FF', letterSpacing: '0.1em', textTransform: 'uppercase', marginBottom: '0.75rem' }}>
                 Our Mission

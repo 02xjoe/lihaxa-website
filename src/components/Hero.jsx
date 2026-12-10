@@ -35,7 +35,7 @@ function ChatBubble({ msg, visible }) {
         borderRadius: isUser ? '14px 14px 4px 14px' : '14px 14px 14px 4px',
         background: isUser ? '#0080FF' : '#fff',
         color: isUser ? '#fff' : '#0B0F1F',
-        fontSize: '0.82rem', lineHeight: 1.5,
+        fontSize: '0.82rem', lineHeight: 1.5, textAlign: 'left',
         boxShadow: isUser ? 'none' : '0 1px 6px rgba(0,0,0,0.08)',
       }}>{msg.text}</div>
     </motion.div>
@@ -69,7 +69,7 @@ function ChatMockup() {
           color: '#fff', fontWeight: 800, fontSize: '0.8rem',
           fontFamily: '"Fraunces", Georgia, serif', flexShrink: 0,
         }}>A</div>
-        <div>
+        <div style={{ textAlign: 'left' }}>
           <div style={{ fontWeight: 700, fontSize: '0.85rem', color: '#0B0F1F' }}>Ally by Lihaxa</div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '4px', fontSize: '0.72rem', color: '#28BD66', fontWeight: 600 }}>
             <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#28BD66', display: 'inline-block' }} />
@@ -111,7 +111,7 @@ function ChatMockup() {
         background: '#fff', borderTop: '1px solid #E8EDF4',
         padding: '0.7rem 1rem', display: 'flex', alignItems: 'center', gap: '0.5rem',
       }}>
-        <div style={{ flex: 1, background: '#F0F4F8', borderRadius: '100px', padding: '0.5rem 0.9rem', fontSize: '0.8rem', color: '#64748B' }}>Message</div>
+        <div style={{ flex: 1, background: '#F0F4F8', borderRadius: '100px', padding: '0.5rem 0.9rem', fontSize: '0.8rem', color: '#64748B', textAlign: 'left' }}>Message</div>
         <div style={{ width: 32, height: 32, borderRadius: '50%', background: '#25D366', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>
         </div>
@@ -134,10 +134,14 @@ export default function Hero() {
           align-items: center;
         }
         .hero-chat-col { display: flex; justify-content: center; align-items: center; }
+        .hero-text-col { text-align: left; }
+        .hero-cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
         @media (max-width: 768px) {
           .hero-grid { grid-template-columns: 1fr !important; }
           .hero-chat-col { order: 2; }
           .hero-text-col { order: 1; }
+          .hero-text-col { text-align: center; }
+          .hero-cta-row { justify-content: center; }
         }
       `}</style>
 
@@ -177,8 +181,8 @@ export default function Hero() {
               </motion.p>
 
               {/* CTAs */}
-              <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }}
-                style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', alignItems: 'center', marginBottom: '0' }}>
+              <motion.div className="hero-cta-row" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }}
+                style={{ marginBottom: '0' }}>
 
                 <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer"
                   onClick={() => trackCTAClick('Hero — Get Started', 'whatsapp')}
